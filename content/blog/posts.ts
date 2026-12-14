@@ -2155,7 +2155,7 @@ const deepCleaningVsRegularHouseCleaning: BlogPost = {
         ["It is a seasonal reset. ", "A spring or fall clean clears the dust, cobwebs, and buildup that a normal routine leaves behind over a season."],
         ["Guests or holidays are coming. ", "Kitchens, bathrooms, and living areas get extra attention before family visits or an event at home, which is why many people book one this time of year."],
         ["You finished a home project. ", "Fine dust travels after a renovation, a painting job, or a big reorganization, and it settles on surfaces and edges."],
-        ["You are moving. ", "A whole-home clean before belongings arrive, or once rooms are empty, reaches areas that are normally blocked. For rentals and handoffs, we also offer dedicated ", { text: "move-in and move-out cleaning", href: "/services/move-in-move-out-cleaning" }, "."]
+        ["You are moving. ", "A whole-home clean before belongings arrive, or once rooms are empty, reaches areas that are normally blocked. For rentals and handoffs, we also offer dedicated ", { text: "move-in and move-out cleaning", href: "/services/move-in-move-out-cleaning" }, ", and our ", { text: "move-out cleaning checklist for Seattle renters", href: "/blog/move-out-cleaning-checklist-seattle-renters" }, " covers what to do room by room."]
       ]
     },
     { type: "heading", level: 2, id: "how-often-for-each", text: "How Often Should You Do Each One?" },
@@ -2617,6 +2617,357 @@ const howOftenShouldCommercialFloorsBeStrippedAndWaxed: BlogPost = {
   ]
 };
 
+const moveOutCleaningChecklistSeattleRenters: BlogPost = {
+  slug: "move-out-cleaning-checklist-seattle-renters",
+  title: "Move-Out Cleaning Checklist for Seattle Renters",
+  seoTitle: "Move-Out Cleaning Checklist for Seattle Renters",
+  description:
+    "A room-by-room move-out cleaning checklist for Seattle renters, with the spots people miss, the right order to clean in, and how cleaning relates to your deposit.",
+  category: "move-in-move-out",
+  publishedAt: "2026-12-14",
+  draft: false,
+  readingTime: "10 min read",
+  tags: ["move-out cleaning checklist", "move out cleaning Seattle", "apartment move-out cleaning", "end of lease cleaning", "Seattle renters", "security deposit cleaning"],
+  relatedPostSlugs: ["deep-cleaning-vs-regular-house-cleaning"],
+  relatedServiceSlugs: ["move-in-move-out-cleaning", "residential-deep-cleaning", "carpet-cleaning", "residential-window-cleaning", "junk-removal"],
+  relatedIndustrySlugs: ["property-management"],
+  image: {
+    src: "/media/blog/move-out-cleaning-empty-apartment.webp",
+    alt: "Bucket of cleaning supplies and a mop on the wood floor of a nearly empty room with moving boxes in the background",
+    width: 1040,
+    height: 585
+  },
+  content: [
+    {
+      type: "paragraph",
+      text: [
+        "To clean a rental before you move out, wait until it is empty, then work through the kitchen, bathrooms, closets, and living areas from top to bottom, and finish with the floors. Compare the result with the checklist you signed when you moved in, and take dated photos before you hand back the keys."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "The details are where most people lose time. Moving out uncovers every spot the furniture was hiding, usually on the day you have the least energy to deal with it. This guide gives you a room-by-room checklist, the order to work in, the places that get missed, and what the City of Seattle says about cleaning and your deposit."
+      ]
+    },
+    { type: "heading", level: 2, id: "how-clean-does-it-need-to-be", text: "How Clean Does a Seattle Rental Need to Be?" },
+    {
+      type: "paragraph",
+      text: [
+        "The City of Seattle's guidance is that you must return the unit in the condition you rented it, except for reasonable wear and tear. Its ", { text: "security deposit page for renters", href: "https://www.seattle.gov/rentinginseattle/renters/moving-out/return-of-your-security-deposit" }, " gives faded paint, scuff marks on linoleum, and wear patterns in carpet as examples of wear. Holes in the wall, broken windows, and burn marks are its examples of damage."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Dirt is a separate question from both. A greasy oven or a soap-coated shower is something you can fix before you leave, which is why cleaning is worth the effort: it is one of the few parts of a move-out you fully control."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Before you start, find these three documents:"
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Your move-in checklist. ", "The City says landlords must use the checklist you both signed at move-in to decide whether you are responsible for damage. It is your best record of the starting condition."],
+        ["Your lease. ", "Look for move-out instructions, such as how to return keys or what the unit should look like."],
+        ["Any move-out list from your landlord or property manager. ", "If you were given one, follow it first and use this guide to fill the gaps."]
+      ]
+    },
+    { type: "heading", level: 2, id: "best-order-to-clean", text: "The Best Order to Clean In" },
+    {
+      type: "paragraph",
+      text: [
+        "Order matters because dust falls and people walk. Clean a floor first and you will clean it twice."
+      ]
+    },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        ["Empty the unit completely. ", "Cleaning around boxes leaves edges and corners untouched."],
+        ["Clear out trash and unwanted items. ", "Include the storage locker, balcony, and parking space."],
+        ["Start the slow jobs. ", "Apply oven cleaner, empty the refrigerator, and let shower products sit for the time on the label while you work elsewhere."],
+        ["Dust from the top down. ", "Do light fixtures, shelves, and door frames before sills and baseboards."],
+        ["Clean the kitchen, then the bathrooms. ", "They take the longest, so do them while you still have energy."],
+        ["Finish closets, bedrooms, and living areas. ", "These go quickly once they are empty."],
+        ["Do the floors last. ", "Start in the farthest corner and work toward the front door."],
+        ["Take photos, then lock up. ", "Photograph every room after the floors are dry."]
+      ]
+    },
+    {
+      type: "callout",
+      title: "Clean safely",
+      text: [
+        "Read the label on every product, keep windows open or fans running, and never mix cleaners. Bleach combined with ammonia or an acidic cleaner, including vinegar, releases toxic gas."
+      ]
+    },
+    { type: "heading", level: 2, id: "kitchen-checklist", text: "Kitchen Move-Out Checklist" },
+    {
+      type: "paragraph",
+      text: [
+        "The kitchen usually takes the longest, because grease spreads further than it looks. Open every door and drawer as you go."
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Oven interior, racks, door glass, and the drawer underneath"],
+        ["Stovetop, burners, drip pans, and control knobs"],
+        ["Range hood and its filter, which collects grease on the underside"],
+        ["Refrigerator and freezer shelves, drawers, and door seals"],
+        ["Microwave, inside and out"],
+        ["Dishwasher door edges, seal, and filter if it is removable"],
+        ["Cabinet and drawer interiors, fronts, and handles"],
+        ["Countertops and backsplash, including the strip behind the stove"],
+        ["Sink, faucet, and drain"],
+        ["Baseboards and the floor along the cabinet edges"]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Check the floor beside and behind the refrigerator if you can roll it out without damaging the floor or straining a water line. Leave a gas range where it is unless your landlord tells you otherwise. If the oven has a self-cleaning cycle, follow the manual and run it days ahead, not on your last morning."
+      ]
+    },
+    { type: "heading", level: 2, id: "bathroom-checklist", text: "Bathroom Move-Out Checklist" },
+    {
+      type: "paragraph",
+      text: [
+        "Soap film and mineral deposits need time more than force. Let the product sit, then scrub."
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Toilet bowl, seat, hinges, base, and the floor behind it"],
+        ["Tub and shower walls, including corners and ledges"],
+        ["Shower door, frame, and bottom track"],
+        ["Grout lines and any mildew on caulk"],
+        ["Sink, faucet, and drain"],
+        ["Mirror, medicine cabinet, and vanity drawers"],
+        ["Exhaust fan cover, which holds more dust than you expect"],
+        ["Towel bars, switch plates, and door handles"],
+        ["Floor edges and the space behind the door"]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Some marks will not come out. Caulk that is stained all the way through or a tub with a worn finish is a maintenance issue, so photograph it and move on rather than damaging the surface. If mold keeps returning, tell your landlord in writing, because the cause may be moisture that cleaning cannot fix."
+      ]
+    },
+    { type: "heading", level: 2, id: "bedrooms-living-areas-checklist", text: "Bedrooms, Closets, and Living Areas" },
+    {
+      type: "paragraph",
+      text: [
+        "Empty rooms are simple to clean, but they hide nothing. The outline where a couch or bed stood is often the first thing you see."
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Closet shelves, rods, and floors"],
+        ["Window sills and tracks"],
+        ["Blinds, wiped slat by slat or dusted"],
+        ["Baseboards, especially where furniture stood"],
+        ["Doors, door frames, and the top edge of each door"],
+        ["Light switches and outlet covers"],
+        ["Light fixtures and ceiling fan blades you can reach safely"],
+        ["Heater covers and vent covers"],
+        ["Cobwebs in ceiling corners"],
+        ["Carpet edges and hard-floor corners"]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Be careful with scuffs on painted walls. Melamine sponges and strong cleaners can leave a shiny or faded patch that stands out more than the mark did. Test a hidden spot first, and ask before you patch or repaint anything."
+      ]
+    },
+    { type: "heading", level: 2, id: "outside-and-entry", text: "Entry, Balcony, and Storage" },
+    {
+      type: "paragraph",
+      text: [
+        "These areas are easy to forget because they are not part of the daily living space:"
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Front door, inside and out, plus the threshold"],
+        ["Laundry area, including the lint trap, detergent drawer, and washer door seal"],
+        ["Balcony or patio floor, railing, and sliding door track"],
+        ["Storage locker, garage, and assigned parking space"],
+        ["Mailbox, emptied on your last day"]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "In Seattle's wet months, balconies and entry floors pick up leaves, moss, and tracked-in mud. If you are moving in winter, put down old towels or cardboard for the movers and leave the entry floor until they have gone."
+      ]
+    },
+    { type: "heading", level: 2, id: "most-missed-spots", text: "The Spots Renters Miss Most" },
+    {
+      type: "paragraph",
+      text: [
+        "If you only have an hour left, use it here. Each of these is hidden while you live in the home and obvious once it is empty."
+      ]
+    },
+    {
+      type: "table",
+      caption: "Commonly missed move-out cleaning spots and how to handle them",
+      columns: ["Spot", "Why It Gets Missed", "What to Do"],
+      rows: [
+        [["Range hood filter"], ["You only see it from below"], ["Remove it, soak it in hot water and dish soap, and dry it fully"]],
+        [["Refrigerator door seals"], ["Crumbs sit inside the folds"], ["Open the folds and wipe with a damp cloth"]],
+        [["Oven door glass"], ["It looks dark when the door is shut"], ["Clean the inside of the glass along with the racks"]],
+        [["Window and shower tracks"], ["Dirt packs into the corners"], ["Loosen it with a small brush, vacuum, then wipe"]],
+        [["Closet shelves"], ["They sit above eye level"], ["Wipe them after the last box is out"]],
+        [["Tops of doors and cabinets"], ["Nobody looks up"], ["Dust them before you clean anything below"]],
+        [["Behind the toilet and bathroom door"], ["They are awkward to reach"], ["Clean by hand rather than with a mop"]]
+      ]
+    },
+    { type: "heading", level: 2, id: "what-about-carpet", text: "Do You Have to Clean the Carpet?" },
+    {
+      type: "paragraph",
+      text: [
+        "Vacuum thoroughly either way, including the edges and closet floors. Beyond that, start with your lease and your move-in checklist. ", { text: "Washington's deposit statute, RCW 59.18.280", href: "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18.280" }, ", says a landlord may not withhold deposit money for carpet cleaning unless they document wear to the carpet beyond ordinary use."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Spills, pet stains, and odors are different from a faded walkway, and they are harder to remove the longer they sit. If your carpet has them, ", { text: "professional carpet cleaning", href: "/services/carpet-cleaning" }, " is easiest once the rooms are empty. Schedule it after the rest of the cleaning so nobody walks dust back over damp carpet."
+      ]
+    },
+    { type: "heading", level: 2, id: "cleaning-and-your-deposit", text: "Cleaning and Your Security Deposit in Seattle" },
+    {
+      type: "paragraph",
+      text: [
+        "The City's renter guidance, as of December 2026, covers several points that affect how you plan your move-out:"
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["The deadline is 30 days. ", "Your landlord has 30 days from your move-out to return the deposit, provide a statement explaining what is being kept, or both. Some older guides still say 21 days."],
+        ["A move-in cleaning charge counts. ", "If your landlord charged you for cleaning when you moved in, you cannot be charged for cleaning when you move out."],
+        ["An exit walkthrough is optional. ", "Your landlord does not have to do one, but you can ask."],
+        ["Photos are recommended. ", "The City suggests taking pictures that show the unit's condition, including how clean it is."],
+        ["Your new address matters. ", "It is your responsibility to give your landlord a correct mailing address for the refund."]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "This is general information, not legal advice, and rules change. For questions about your own situation, call the Renting in Seattle Helpline at 206-684-5700. If you rent outside the city, the local rules may differ. No cleaner can promise that you will get a deposit back, because that decision also depends on damage, unpaid rent, and utility charges."
+      ]
+    },
+    { type: "heading", level: 2, id: "document-the-unit", text: "How to Document a Clean Unit" },
+    {
+      type: "paragraph",
+      text: [
+        "Ten minutes of photos can settle a question that would otherwise come down to memory. Do it in daylight if you can, with every light on."
+      ]
+    },
+    {
+      type: "list",
+      items: [
+        ["Photograph each room from two opposite corners."],
+        ["Open the oven, refrigerator, cabinets, and closets and take a picture of each interior."],
+        ["Take close-ups of anything already marked on your move-in checklist."],
+        ["Record one slow video walking from the front door through every room."],
+        ["Keep receipts for any cleaning you paid for."],
+        ["Email the photos to yourself the same day so there is a dated copy."]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "When you hand the unit back, return everything that opens a door, including garage remotes, mailbox keys, and fobs. If your building uses an app for entry, ask how your access will be closed out, and get written confirmation of what you returned."
+      ]
+    },
+    { type: "heading", level: 2, id: "clean-yourself-or-hire", text: "Should You Clean It Yourself or Hire Help?" },
+    {
+      type: "paragraph",
+      text: [
+        "Plenty of renters handle a move-out clean themselves. It works well for a smaller unit that has been kept up, when you have a free day between the movers and the key handover, and when someone can help."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Hiring help makes more sense when the timeline is tight, the kitchen and bathrooms have years of buildup, or you have to be at the new place the same day. You can also split the work: clear the trash and clean the closets yourself, then leave the kitchen, bathrooms, and floors to a crew."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "If you hire a company, ask what is standard and what costs extra. Our ", { text: "move-in and move-out cleaning service", href: "/services/move-in-move-out-cleaning" }, " covers kitchens, bathrooms, living areas, empty closets, baseboards, and floors. Oven and refrigerator interiors, cabinet and drawer interiors, interior windows, and carpet cleaning are available, but we confirm them in the quote. If you have a checklist from your landlord, send it with your request so the scope is built around it."
+      ]
+    },
+    { type: "heading", level: 2, id: "when-to-schedule", text: "When to Schedule Move-Out Cleaning" },
+    {
+      type: "paragraph",
+      text: [
+        "The best window is after the movers leave and before you return the keys. Try to leave a full day between the cleaning and any walkthrough, so there is time to fix something you missed. Keep the power and water on until the cleaning is finished."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Month ends fill up first because so many leases finish then, so book as soon as you know your date. If you are leaving furniture or other bulky items, arrange ", { text: "junk removal", href: "/services/junk-removal" }, " before the cleaning, not after it."
+      ]
+    },
+    {
+      type: "callout",
+      title: "Moving out soon?",
+      text: [
+        "Learn more about ", { text: "move-out cleaning in Seattle", href: "/services/move-in-move-out-cleaning" }, ", call us at ", siteConfig.phoneDisplay, ", or ", { text: "Get a Free Quote", href: quoteHrefForService("move-in-move-out-cleaning", "Apartment / Condo") }, ". Tell us your move-out date, the size of the unit, and any checklist you need to meet."
+      ]
+    },
+    {
+      type: "faq",
+      title: "Frequently Asked Questions",
+      items: [
+        {
+          question: "What should I clean before moving out of an apartment?",
+          answer: ["Clean the kitchen and its appliances, the bathrooms, closets, window sills and tracks, baseboards, doors, light switches, and all floors. Include the balcony, laundry area, and storage space if you have them. If your landlord gave you a move-out list, follow that first."]
+        },
+        {
+          question: "Can a landlord in Seattle charge me for cleaning?",
+          answer: ["It depends on the condition of the unit and what you paid at move-in. You are expected to return the unit as you rented it, apart from reasonable wear and tear. The City of Seattle says that if you were charged for cleaning when you moved in, you cannot be charged for cleaning when you move out. The Renting in Seattle Helpline can answer questions about your situation."]
+        },
+        {
+          question: "How long does a landlord have to return a deposit in Washington?",
+          answer: ["The landlord has 30 days from your move-out to return the deposit or send a statement explaining what is being kept. The limit used to be 21 days, so older articles may be out of date."]
+        },
+        {
+          question: "Is dirt considered normal wear and tear?",
+          answer: ["Generally, no. Wear and tear is gradual change from normal use, such as fading paint or a worn path in the carpet. Grease, soap buildup, and food residue can be cleaned off, so it is safer to deal with them before you leave."]
+        },
+        {
+          question: "Should I clean before or after the movers come?",
+          answer: ["After. Moving furniture exposes dust and tracks dirt across the floors, so anything cleaned beforehand often needs doing again. You can get ahead by cleaning the oven and any empty closets or cabinets before moving day."]
+        },
+        {
+          question: "Do I need to be there during a professional move-out cleaning?",
+          answer: ["Not always. Access can usually be arranged through a lockbox, a code, or an on-site manager. Share parking, elevator, and entry details ahead of time, and plan to look over the finished unit and take your photos before you return the keys."]
+        },
+        {
+          question: "Is move-out cleaning the same as deep cleaning?",
+          answer: ["They overlap, but move-out cleaning is done in an empty unit and works toward a handover date. A deep clean is usually a reset for a home you are staying in. Our guide to ", { text: "deep cleaning vs. regular house cleaning", href: "/blog/deep-cleaning-vs-regular-house-cleaning" }, " explains how that service compares with routine visits."]
+        }
+      ]
+    }
+  ]
+};
+
 // Only approved, fact-checked articles belong here: no placeholder posts.
 export const blogPosts: readonly BlogPost[] = [
   howOftenShouldOfficeBeProfessionallyCleaned,
@@ -2626,5 +2977,6 @@ export const blogPosts: readonly BlogPost[] = [
   howOftenShouldCommercialCarpetsBeCleaned,
   howOftenShouldCommercialWindowsBeCleaned,
   deepCleaningVsRegularHouseCleaning,
-  howOftenShouldCommercialFloorsBeStrippedAndWaxed
+  howOftenShouldCommercialFloorsBeStrippedAndWaxed,
+  moveOutCleaningChecklistSeattleRenters
 ];
