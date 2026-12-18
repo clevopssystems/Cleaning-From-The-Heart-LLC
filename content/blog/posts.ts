@@ -2154,7 +2154,7 @@ const deepCleaningVsRegularHouseCleaning: BlogPost = {
         ["You are starting recurring service. ", "A deep clean first sets the baseline, so recurring visits can hold it there in less time."],
         ["It is a seasonal reset. ", "A spring or fall clean clears the dust, cobwebs, and buildup that a normal routine leaves behind over a season."],
         ["Guests or holidays are coming. ", "Kitchens, bathrooms, and living areas get extra attention before family visits or an event at home, which is why many people book one this time of year."],
-        ["You finished a home project. ", "Fine dust travels after a renovation, a painting job, or a big reorganization, and it settles on surfaces and edges."],
+        ["You finished a home project. ", "Fine dust travels after a renovation, a painting job, or a big reorganization, and it settles on surfaces and edges. After construction work, see our guide on ", { text: "how to clean up after a home renovation", href: "/blog/how-to-clean-after-home-renovation" }, "."],
         ["You are moving. ", "A whole-home clean before belongings arrive, or once rooms are empty, reaches areas that are normally blocked. For rentals and handoffs, we also offer dedicated ", { text: "move-in and move-out cleaning", href: "/services/move-in-move-out-cleaning" }, ", and our ", { text: "move-out cleaning checklist for Seattle renters", href: "/blog/move-out-cleaning-checklist-seattle-renters" }, " covers what to do room by room."]
       ]
     },
@@ -2968,6 +2968,272 @@ const moveOutCleaningChecklistSeattleRenters: BlogPost = {
   ]
 };
 
+const howToCleanAfterHomeRenovation: BlogPost = {
+  slug: "how-to-clean-after-home-renovation",
+  title: "How to Clean Up After a Home Renovation: Getting Rid of Construction Dust",
+  seoTitle: "How to Clean Up After a Home Renovation",
+  description:
+    "How to clean up after a home renovation: the safety checks to make first, the right tools, a step-by-step order for construction dust, and why it keeps coming back.",
+  category: "post-construction",
+  publishedAt: "2026-12-18",
+  draft: false,
+  readingTime: "9 min read",
+  tags: ["post-construction cleaning", "renovation cleanup", "construction dust", "drywall dust", "remodel cleaning", "Seattle home renovation"],
+  relatedPostSlugs: ["deep-cleaning-vs-regular-house-cleaning", "move-out-cleaning-checklist-seattle-renters"],
+  relatedServiceSlugs: ["post-construction-renovation-cleanup", "residential-deep-cleaning", "carpet-cleaning", "window-cleaning"],
+  image: {
+    src: "/media/blog/kitchen-remodel-construction-dust.webp",
+    alt: "Kitchen in the middle of a remodel, with dusty floors, new wall tile, a stepladder, and exposed wiring",
+    width: 1040,
+    height: 585
+  },
+  content: [
+    {
+      type: "paragraph",
+      text: [
+        "To clean up after a home renovation, start once the dusty work is finished and the dust has had time to settle. Turn off the heating system, bag the loose debris, and vacuum every surface from the ceiling down with a HEPA-filtered vacuum. Then wipe everything with damp cloths, clean the floors last, change the furnace filter, and plan a second, lighter pass a few days later."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "That sounds simple, but construction dust behaves differently from ordinary household dust, and the usual cleaning habits can spread it around or damage new finishes. This guide covers the safety checks to make first, the tools that work, a step-by-step order, and the mistakes that cause the most trouble."
+      ]
+    },
+    { type: "heading", level: 2, id: "why-renovation-dust-is-different", text: "Why Renovation Dust Is Harder to Clean" },
+    {
+      type: "paragraph",
+      text: [
+        "Drywall sanding, plaster, sawdust, and tile cutting produce dust that is much finer than everyday household dust. It stays in the air long after the tools stop, drifts through doorways and up stairwells, and settles on surfaces nowhere near the work. A kitchen remodel can leave a film on bedroom shelves upstairs, even when the work area was sealed with plastic."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Because it is so fine, it also settles on every upward-facing edge: the tops of door frames and cabinets, window sills, baseboards, light fixtures, and vent covers. Those are the places a normal cleaning routine never reaches, which is why a home can look clean after a quick wipe and still be dusty a week later."
+      ]
+    },
+    { type: "heading", level: 2, id: "safety-checks-first", text: "Safety Checks Before You Start" },
+    {
+      type: "paragraph",
+      text: [
+        "Most renovation dust is a nuisance rather than a hazard, but two situations need a different approach."
+      ]
+    },
+    { type: "heading", level: 3, id: "homes-built-before-1978", text: "Homes Built Before 1978" },
+    {
+      type: "paragraph",
+      text: [
+        "If your home was built before 1978, it may have lead-based paint, and sanding, scraping, or demolishing painted surfaces can create lead dust. The EPA's ", { text: "guidance on lead-safe renovations", href: "https://www.epa.gov/lead/lead-safe-renovations-diyers" }, " recommends hiring a lead-safe certified contractor for this kind of work. Its cleanup steps include mopping hard floors, cleaning walls with a HEPA vacuum or a damp cloth, HEPA-vacuuming all remaining surfaces, and wiping everything with wet disposable cloths until they come away clean. The same page notes that you can have a certified professional test for lead dust afterward."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "If painted surfaces in an older home were disturbed, ask your contractor whether lead-safe work practices were used before anyone does a general cleanup. Ordinary cleaning methods, including the ones in this guide, are not a substitute for lead-safe cleanup."
+      ]
+    },
+    { type: "heading", level: 3, id: "concrete-tile-and-stone-dust", text: "Concrete, Tile, and Stone Dust" },
+    {
+      type: "paragraph",
+      text: [
+        "Cutting or grinding concrete, tile, brick, or stone can release crystalline silica, which is harmful to breathe. Never dry sweep or blow this dust around. Vacuum it with a HEPA filter or wet it down first, and wear a properly fitted respirator while you work."
+      ]
+    },
+    {
+      type: "callout",
+      title: "Protect yourself during cleanup",
+      text: [
+        "Wear a well-fitted N95 or better respirator, safety glasses, and gloves. Keep children and pets out of the area until the cleanup is finished, and wash your work clothes separately."
+      ]
+    },
+    { type: "heading", level: 2, id: "what-you-need", text: "What You Need" },
+    {
+      type: "list",
+      items: [
+        ["A wet/dry shop vacuum with a HEPA filter or a fine-dust filter and bag. ", "Fine drywall dust can clog or damage an ordinary household vacuum."],
+        ["Brush and crevice attachments ", "for trim, tracks, vents, and corners."],
+        ["Plenty of microfiber cloths. ", "They hold fine dust instead of pushing it around."],
+        ["Two buckets, ", "one for clean water and one for rinsing, so you are not spreading a gray film."],
+        ["A flat mop with washable or disposable pads ", "suited to your new flooring."],
+        ["A sturdy step stool ", "for high surfaces."],
+        ["Heavy-duty trash bags ", "for debris and used cloths."],
+        ["A replacement furnace or HVAC filter ", "in the right size for your system."]
+      ]
+    },
+    {
+      type: "image",
+      image: {
+        src: "/media/blog/shop-vacuum-new-floor-renovation.webp",
+        alt: "Shop vacuum and push broom on newly installed flooring in a home at the end of a renovation",
+        width: 640,
+        height: 960,
+        caption: "A shop vacuum with a fine-dust filter does most of the work after a remodel."
+      }
+    },
+    { type: "heading", level: 2, id: "step-by-step", text: "Step-by-Step: How to Clean After a Renovation" },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        ["Wait for the dusty work to finish. ", "Cleaning while sanding, cutting, or drilling is still going on means doing it twice. Give the air time to settle before you start."],
+        ["Turn off the heating and cooling system. ", "A forced-air system pulls dust into the ducts and blows it into clean rooms. Open windows if the weather allows."],
+        ["Take down plastic sheeting carefully. ", "Fold it inward so the dust stays trapped inside, then bag it."],
+        ["Pick up the loose debris. ", "Bag scraps, packaging, and chunks by hand or with a dustpan before vacuuming."],
+        ["Vacuum from the top down. ", "Start with ceilings, light fixtures, and the tops of door frames and cabinets, then walls, trim, sills, and vents. Do the floor last."],
+        ["Wipe every surface with a damp cloth. ", "Use plain water or a mild cleaner, rinse the cloth often, and change the water as soon as it turns cloudy."],
+        ["Clean the insides. ", "Vacuum and wipe cabinet interiors, drawer boxes, closet shelves, and window tracks."],
+        ["Finish the floors. ", "Vacuum again, then damp mop hard floors using a method the flooring maker approves."],
+        ["Change the HVAC filter. ", "Wipe the vent covers before you turn the system back on."],
+        ["Do a second pass in a few days. ", "Dust that was still airborne will have landed. A lighter wipe and vacuum usually finishes the job."]
+      ]
+    },
+    { type: "heading", level: 2, id: "room-by-room", text: "Room-by-Room Details" },
+    { type: "heading", level: 3, id: "kitchen-after-remodel", text: "Kitchen" },
+    {
+      type: "paragraph",
+      text: [
+        "New cabinetry almost always holds sawdust inside drawer boxes, under shelves, and on the cabinet tops. Vacuum those first, then wipe. Peel protective film and labels off appliances and fixtures, and clean off the leftover adhesive with a product that is safe for the finish. Wipe out the range hood and the inside of the microwave and refrigerator, since dust gets in through every gap."
+      ]
+    },
+    { type: "heading", level: 3, id: "bathroom-after-remodel", text: "Bathroom" },
+    {
+      type: "paragraph",
+      text: [
+        "Fresh tile often has a thin gray grout haze. Ask your tile installer when it is safe to clean and which product to use, because new grout and sealant need time to cure. Vacuum the dust out of the shower pan and the exhaust fan cover, and remove the protective film from new faucets, showerheads, and glass."
+      ]
+    },
+    { type: "heading", level: 3, id: "living-areas-after-remodel", text: "Living Areas and Bedrooms" },
+    {
+      type: "paragraph",
+      text: [
+        "Dust finds its way into rooms nobody worked in. Vacuum upholstery and mattresses with a brush attachment, wash curtains and bedding that were left out, and dust electronics with a dry microfiber cloth. Check closets and the tops of bookshelves, which are easy to miss."
+      ]
+    },
+    { type: "heading", level: 3, id: "floors-after-remodel", text: "Floors" },
+    {
+      type: "paragraph",
+      text: [
+        "Always vacuum hard floors before anything wet touches them, so grit gets lifted instead of dragged across the new finish. Follow the flooring maker's care instructions for hardwood, luxury vinyl, and laminate, and keep standing water off seams. Carpet can be vacuumed slowly in overlapping passes. If fine dust has worked deep into it, ", { text: "professional carpet cleaning", href: "/services/carpet-cleaning" }, " may be needed once the construction is completely finished."
+      ]
+    },
+    { type: "heading", level: 2, id: "mistakes-to-avoid", text: "Mistakes That Make Renovation Dust Worse" },
+    {
+      type: "table",
+      caption: "Common renovation cleanup mistakes and what to do instead",
+      columns: ["Mistake", "Why It Backfires", "Do This Instead"],
+      rows: [
+        [["Dry sweeping"], ["Throws fine dust back into the air"], ["Vacuum first, then damp wipe"]],
+        [["Using a regular household vacuum"], ["Fine dust can clog the filter and blow back out"], ["Use a shop vacuum with a HEPA or fine-dust filter"]],
+        [["Wiping wet before vacuuming"], ["Drywall dust turns into a paste and smears"], ["Remove as much dry dust as possible first"]],
+        [["Running the furnace during cleanup"], ["Spreads dust through the ducts to every room"], ["Turn it off, then change the filter afterward"]],
+        [["Using a feather duster"], ["Moves dust from one surface to another"], ["Use damp microfiber cloths and rinse them often"]],
+        [["Scraping new glass or stone"], ["Can scratch coatings and finishes"], ["Check the manufacturer's care instructions first"]],
+        [["Stopping after one pass"], ["Airborne dust lands after you finish"], ["Plan a second, lighter pass a few days later"]]
+      ]
+    },
+    { type: "heading", level: 2, id: "hvac-and-ducts", text: "What About the HVAC System and Air Ducts?" },
+    {
+      type: "paragraph",
+      text: [
+        "The simplest protection is to keep forced-air heating off while the dust is being made and cleaned up, then change the filter once you are done. Check the new filter again after a few weeks of use. If it is gray already, swap it again."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Duct cleaning is a separate question. The EPA's ", { text: "page on air duct cleaning", href: "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned" }, " says it does not recommend routine duct cleaning, but suggests considering it when ducts are clogged with excessive dust and debris or particles are visibly coming out of the supply registers. If that describes your home after a remodel, talk to an HVAC professional. Duct cleaning is not part of a general house cleaning."
+      ]
+    },
+    { type: "heading", level: 2, id: "why-dust-keeps-coming-back", text: "Why the Dust Keeps Coming Back" },
+    {
+      type: "paragraph",
+      text: [
+        "It is normal to clean thoroughly and find a fresh film a few days later. Fine particles stay suspended for a long time, cleaning stirs some of them back up, and any trade returning for punch-list work brings more in. Dust that got into the ducts or behind trim can also keep working its way out."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "That is why one heavy clean followed by one lighter touch-up usually works better than trying to get everything perfect in one day. If the dust is still returning heavily after two passes and a new filter, the HVAC system is the first thing to check."
+      ]
+    },
+    { type: "heading", level: 2, id: "diy-or-professional", text: "Should You Clean It Yourself or Hire a Professional?" },
+    {
+      type: "paragraph",
+      text: [
+        "A small project, such as a single bathroom or one painted room, is usually manageable on your own with the right vacuum and enough cloths. Larger projects are a different scale of work. A whole-home renovation, a kitchen remodel that spread dust upstairs, or a project with a move-in or listing date can take a homeowner several days."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "Our ", { text: "post-construction and renovation cleanup", href: "/services/post-construction-renovation-cleanup" }, " covers fine dust on accessible surfaces, trim and baseboards, interior glass, empty cabinet interiors, fixtures, vent covers, labels and adhesive, and floors. On dustier projects, we often recommend planning a second pass. Bulk construction waste, such as drywall sheets, lumber, and tile scraps, is not part of the service and goes through your contractor's site disposal. Lead, asbestos, and mold work needs licensed specialists, and we do not handle it."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "If your home simply needs a thorough reset with no construction involved, ", { text: "residential deep cleaning", href: "/services/residential-deep-cleaning" }, " is the better fit. Our guide to ", { text: "deep cleaning vs. regular house cleaning", href: "/blog/deep-cleaning-vs-regular-house-cleaning" }, " explains the difference."
+      ]
+    },
+    { type: "heading", level: 2, id: "when-to-schedule", text: "When to Schedule Post-Renovation Cleaning" },
+    {
+      type: "paragraph",
+      text: [
+        "The best time is after sanding, cutting, and drilling are finished, the flooring is in, and the cabinets and fixtures are installed, but before furniture comes back. Cleaning an empty room is faster and more thorough than working around a houseful of belongings."
+      ]
+    },
+    {
+      type: "paragraph",
+      text: [
+        "If trades are still coming back for punch-list items, do the main clean when most of the work is done and add a quick touch-up close to the date that matters. In Seattle's wet months, entryways and floors also pick up mud from every trip in and out, so keep floor protection down at the doors until the last contractor leaves."
+      ]
+    },
+    {
+      type: "callout",
+      title: "Finished remodeling?",
+      text: [
+        "Learn more about ", { text: "post-construction cleaning in Seattle", href: "/services/post-construction-renovation-cleanup" }, ", call us at ", siteConfig.phoneDisplay, ", or ", { text: "Get a Free Quote", href: quoteHrefForService("post-construction-renovation-cleanup", "House / Single-Family Home") }, ". Tell us what was renovated, how far the dust spread, and the date you need the home ready."
+      ]
+    },
+    {
+      type: "faq",
+      title: "Frequently Asked Questions",
+      items: [
+        {
+          question: "What is the best way to clean construction dust?",
+          answer: ["Vacuum it first with a HEPA-filtered shop vacuum, working from the ceiling down, and then wipe surfaces with damp microfiber cloths. Clean the floors last and change the HVAC filter when you are done. Avoid dry sweeping and feather dusters, which put the dust back into the air."]
+        },
+        {
+          question: "Can I use my regular vacuum to clean drywall dust?",
+          answer: ["It is not a good idea. Drywall dust is fine enough to clog a household vacuum's filter and can blow back out into the room. A shop vacuum with a HEPA or fine-dust filter and a bag is the better tool."]
+        },
+        {
+          question: "How long does construction dust stay in the air?",
+          answer: ["Fine dust can stay suspended for a long time after the work stops, and cleaning stirs some of it back up. That is why it often settles again over the following days and why a second, lighter cleaning pass is worth planning."]
+        },
+        {
+          question: "Should I change my furnace filter after a renovation?",
+          answer: ["Yes. Change it once the cleanup is finished, and check it again after a few weeks of use. Keeping the system off while dust is being made and cleaned up does even more to keep it out of the ducts."]
+        },
+        {
+          question: "Do I need my air ducts cleaned after a remodel?",
+          answer: ["Not automatically. The EPA does not recommend routine duct cleaning, but suggests considering it when ducts are clogged with excessive dust and debris or dust is visibly coming out of the registers. An HVAC professional can tell you whether your system needs it."]
+        },
+        {
+          question: "Is renovation dust dangerous?",
+          answer: ["Most drywall and sawdust is a respiratory irritant, so wear a mask while you clean. Two cases need extra care: homes built before 1978, where disturbed paint can create lead dust, and dust from cutting concrete, tile, or stone, which can contain crystalline silica. Follow EPA lead-safe guidance in older homes."]
+        },
+        {
+          question: "How soon after a renovation should I clean?",
+          answer: ["Once the dusty work, such as sanding, cutting, and drilling, is finished and the dust has had time to settle. Cleaning earlier means repeating it. If contractors still have small items to finish, do the main clean now and a quick touch-up at the end."]
+        }
+      ]
+    }
+  ]
+};
+
 // Only approved, fact-checked articles belong here: no placeholder posts.
 export const blogPosts: readonly BlogPost[] = [
   howOftenShouldOfficeBeProfessionallyCleaned,
@@ -2978,5 +3244,6 @@ export const blogPosts: readonly BlogPost[] = [
   howOftenShouldCommercialWindowsBeCleaned,
   deepCleaningVsRegularHouseCleaning,
   howOftenShouldCommercialFloorsBeStrippedAndWaxed,
-  moveOutCleaningChecklistSeattleRenters
+  moveOutCleaningChecklistSeattleRenters,
+  howToCleanAfterHomeRenovation
 ];

@@ -8,6 +8,7 @@ export const blogCategories = {
   "deep-cleaning": "Deep Cleaning",
   "carpet-cleaning": "Carpet Cleaning",
   "floor-care": "Floor Care",
+  "post-construction": "Post-Construction Cleaning",
   "move-in-move-out": "Move-In & Move-Out",
   "window-cleaning": "Window Cleaning",
   "pressure-washing": "Pressure Washing",
